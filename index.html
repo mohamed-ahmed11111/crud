@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CARD</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+    <section class=" x">
+        <div class="container pt-5 " >
+           <h1 class="text-center z">
+                    <span class="highlight">Bookmarker</span>
+            </h1>
+
+
+
+<div class="dotted-line"></div>
+
+                                <div class="bookmark-header d-flex justify-content-center align-items-center gap-2 py-4 px-3">
+                                <i class="fa-solid fa-bookmark text-success fs-4"></i>
+                                <h2 class="v mb-0">Bookmark your favorite sites</h2>
+                                <i class="fa-solid fa-bookmark text-warning fs-4"></i>
+                                </div>
+                                <!-- *************************************************************** -->
+<div class="mb-3">
+  <label for="siteName" class="form-label d-flex align-items-center gap-2">
+    <i class="fa-solid fa-book"></i>
+    Site Name
+  </label>
+  <input oninput="valid()" type="text" id="siteName" class="w-100 form-control  " placeholder="Bookmark Name">
+  <p class="d-none alert alert-danger" id="va">- اسم المستخدم يجب أن يبدأ بحرف، ويمكن أن يحتوي على حروف، أرقام، وشرطات سفلية (_) فقط.
+</p>
+</div>
+<div class="mb-3">
+  <label for="siteURL" class="form-label d-flex align-items-center gap-2">
+    <i class="fa-solid fa-link "></i>
+    Site URL
+  </label>
+  <input oninput="valid2()" type="url" id="siteURL" class="w-100 form-control" placeholder="Website URL">
+    <p class="d-none alert alert-danger" id="vaz"> - الرابط (URL) يجب أن يكون بصيغة صحيحة مثل: https://example.com
+ </p>
+
+</div>
+<!-- الزرار -->
+<div class="text-center mt-4">
+  <button onclick="add()" class="btn btn-success px-5 py-2 fw-bold">
+    Submit
+  </button>
+</div>
+
+<div class="dotted-line mt-3"></div>
+
+<div id="mohamed">
+  
+</div>
+
+    </section>
+    
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
